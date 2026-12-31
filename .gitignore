@@ -1,0 +1,4 @@
+sim/sim_build/
+obj/
+__pycache__/
+_history/
